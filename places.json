@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "_readme": "مکان‌های اسپانسری. id یکتا و پایدار بماند (کلیدِ شمارش و جایزهٔ یک‌باره است). kind از: cafe shop bakery supermarket pharmacy bank fuel hospital mall convenience museum landmark bazaar culture metro. sponsor:true = حلقهٔ نارنجی + نقطهٔ طلایی روی رادار. from/until پنجرهٔ قرارداد (ISO؛ بیرونش اصلاً ساخته نمی‌شود). reward سکهٔ یک‌بارهٔ بازدید، سقف ۱۰۰۰. خارج از bbox تهران رد می‌شود. سقف ۱۰۰ مکان.",
+  "places": [
+    { "id": "example_cafe", "name": "کافه نمونه", "kind": "cafe",
+      "lat": 35.7014, "lon": 51.4059,
+      "sponsor": true, "from": "2026-09-01", "until": "2026-12-01", "reward": 150 }
+  ]
+}
