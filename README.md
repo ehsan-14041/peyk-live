@@ -33,14 +33,14 @@ const LIVE_BASE = 'https://<user>.github.io/<repo>/';   // اسلشِ آخر ل�
 ### config.json
 
 ```json
-{"v":1,"minApp":0,"missions":true,"places":true,"trackUrl":null}
+{"v":1,"minApp":0,"missions":true,"places":true,"trackUrl":"https://t.dev1.ir/collect.php"}
 ```
 
 - `minApp` — اگر از versionCodeِ اپ بزرگ‌تر باشد، **همهٔ** دادهٔ live نادیده گرفته می‌شود. راهِ
   امنِ عرضهٔ قالبِ جدید: اول اپِ جدید، بعد بالا بردنِ این عدد.
 - `missions` / `places` — **کلیدِ خاموشی**. اگر چیزی در production خراب شد، بدونِ انتشارِ نسخه
   خاموشش کن.
-- `trackUrl` — تا `null` است، ترکر **هیچ درخواستی نمی‌فرستد** و فقط در دستگاه جمع می‌کند.
+- `trackUrl` — آدرس گیرندهٔ آمار ناشناس. فعلاً `https://t.dev1.ir/collect.php`. برای خاموش کردن موقت بگذار `null`.
 
 ## قواعدی که کلاینت اعمال می‌کند (و رکوردِ خراب را تنها می‌اندازد)
 
@@ -69,3 +69,4 @@ const LIVE_BASE = 'https://<user>.github.io/<repo>/';   // اسلشِ آخر ل�
 node .live/serve.js          # هاستِ محلی با CORS باز، روی :8124
 # LIVE_BASE = 'http://127.0.0.1:8124/'  →  بیلد  →  بازی
 ```
+
